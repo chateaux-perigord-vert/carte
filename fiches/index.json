@@ -1,6 +1,6 @@
 {
   "_lisezmoi": "Ce fichier liste les monuments et leur position sur la carte. Il est gere par les administrateurs uniquement. x et y sont en pourcentage de la largeur et de la hauteur de l'image.",
-  "carte": "carte.png",
+  "carte": "carte.webp",
   "monuments": [
     { "id": "beauvais", "x": 44.5, "y": 12.6 },
     { "id": "connezac", "x": 28.6, "y": 23.4 },
