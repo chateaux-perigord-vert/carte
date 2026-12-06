@@ -2,15 +2,11 @@
   "_lisezmoi": "Ce fichier liste les monuments et leur position sur la carte. Il est gere par les administrateurs uniquement. x et y sont en pourcentage de la largeur et de la hauteur de l'image.",
   "carte": "carte.png",
   "monuments": [
-    { "id": "nontron", "x": 86.4, "y": 12.7 },
     { "id": "beauvais", "x": 44.5, "y": 12.6 },
     { "id": "connezac", "x": 28.6, "y": 23.4 },
     { "id": "bellussieres", "x": 36.4, "y": 36.5 },
     { "id": "aucors", "x": 12.3, "y": 37.9 },
     { "id": "bernardieres", "x": 49.8, "y": 55.3 },
     { "id": "lavergne", "x": 21.5, "y": 62.6 },
-    { "id": "beaurecueil", "x": 39.3, "y": 63.7 },
-    { "id": "mareuil", "x": 12.0, "y": 83.1 },
-    { "id": "larenaudie", "x": 89.7, "y": 84.8 }
+    { "id": "beaurecueil", "x": 39.3, "y": 63.7 }
   ]
-}
